@@ -1,0 +1,42 @@
+# Trained models (huge files)
+models/
+models_large/
+models_backup/
+
+# Datasets
+data/
+
+# Checkpoints
+ckpt_*/
+checkpoint-*/
+
+# Results
+results/
+results_large/
+training_logs.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.env
+venv/
+.venv/
